@@ -17,6 +17,7 @@ Adatum Arc (A.Datum), is a small 25 employee company, and is a global and remote
 City Power & Light is a regional utility supplier located in Cloudia, Cloudland and is a 1.2 million BTC (Bitcoin) company and one of Adatum’s corporate clients.
 
 **Challenge**
+
 The team at **CPL** encountered a limitation with the _preview_ feature [Update Management Center](https://learn.microsoft.com/en-us/azure/update-center/overview), where after attempting to obtain update history information for more than 10 subscriptions, the option to select more subscriptions is greyed out, which is a problem because **CPL** has over 70 subscriptions in thier target tenant for which they would like to see the history for.
 
 **Meet the Team**
