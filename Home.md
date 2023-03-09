@@ -4,6 +4,26 @@
 
 ### Get Azure VM Updates by Machines
 
+### Disclaimers
+
+**_Fictional Stories_**
+
+_The example companies, organizations, products, domain names, e-mail addresses, logos, people, places, and events depicted herein are fictitious. No association with any real company, organization, product, domain name, e-mail address, logo, person, places, or events is intended or should be inferred. Adapted from source:  [Disclaimer: Use of Fictitious Names (microsoft.com)](https://support.microsoft.com/en-us/topic/disclaimer-use-of-fictitious-names-945e77c3-2b98-4f03-9ea4-c2447ae1cb81)_
+
+
+
+**Code **
+
+_The Sample Code herin are provided for the purpose of illustration only and is not intended to be used in a production environment._
+_THIS SAMPLE CODE AND ANY RELATED INFORMATION ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED,_
+_INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY AND/OR FITNESS FOR A PARTICULAR PURPOSE._
+_We grant You a nonexclusive, royalty-free right to use and modify the Sample Code and to reproduce and distribute the object code form of the Sample Code, provided that You agree:_
+_(i) to not use Our name, logo, or trademarks to market Your software product in which the Sample Code is embedded;_
+_(ii) to include a valid copyright notice on Your software product in which the Sample Code is embedded; and_
+_(iii) to indemnify, hold harmless, and defend Us and Our suppliers from and against any claims or lawsuits, including attorneys' fees, that arise or result from the use or distribution of the Sample Code._
+_This posting is provided "AS IS" with no warranties, and confers no rights._
+
+
 **Synopsis**
 
 The new Cloud Center of Excellence Team at **City Power & Light (CPL)** would like to obtain some historical information on updates for their virtual machines, but not be encumbered by the efforts of crafting complex kusto queries and joining talbes accross up to over 100 log analytics workspaces in their current enterprise. 
