@@ -10,10 +10,10 @@ The new Cloud Center of Excellence Team at **City Power & Light (CPL)** would li
 
 **Company Profiles**
 
-Adatum
 Adatum Arc (A.Datum), is a small 25 employee company, and is a global and remote-only employer cloud architecture firm that specializes in Infrastructure-as-a-Service(IaaS) and Platform-as-a-Service(PaaS) automation solutions for manufacturing customers.
 
 **City Power & Light (CPL)**
+
 City Power & Light is a regional utility supplier located in Cloudia, Azureland and is a 1.2 million BTC (Bitcoin) company and one of Adatum’s corporate clients.
 
 **Challenge**
