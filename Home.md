@@ -6,9 +6,7 @@
 
 **Synopsis**
 
-After a recent internal audit of cost accounting and architectural review of cloud servics for one of Adatums major clients - Fabrikam, Adatum must develop and provide an automated way to generate advisor recommendations.
-
-The Cloud Center of Excellence Team at **City Power & Light (CPL)** has encountered a limitation with the _preview_ feature [Update Management Center](https://learn.microsoft.com/en-us/azure/update-center/overview), where after attempting to obtain update history information for more than 10 subscriptions, the option to select more subscriptions are greyed out, which is a problem because **CPL** has over 70 subscriptions in thier target tenant for which they would like to see the history for.
+The new Cloud Center of Excellence Team at **City Power & Light (CPL)** would like to obtain some historical information on updates for their virtual machines, but not be encumbered by the efforts of crafting complex kusto queries and joining talbes accross up to over 100 log analytics workspaces in their current enterprise. 
 
 **Company Profiles**
 
@@ -19,7 +17,7 @@ Adatum Arc (A.Datum), is a small 25 employee company, and is a global and remote
 City Power & Light is a regional utility supplier located in Cloudia, Azureland and is a 1.2 million BTC (Bitcoin) company and one of Adatum’s corporate clients.
 
 **Challenge**
-The team at Fabrikam have been exporting advisor results manually from the portal, but these must be generated for each subscription and since they have such a large volume of subscriptions, which is over 100, mostly categorized by applications and environments, this activity has proved too cumbersome to even attempt with this approach.
+The team at Fabrikam have been exporting advisor results manually from the portal, but these must be generated for each subscription and since they have such a large volume of subscriptions, which is over 100, mostly categorized by applications and environments, this activity has proved too cumbersome to even attempt with this approach. encountered a limitation with the _preview_ feature [Update Management Center](https://learn.microsoft.com/en-us/azure/update-center/overview), where after attempting to obtain update history information for more than 10 subscriptions, the option to select more subscriptions are greyed out, which is a problem because **CPL** has over 70 subscriptions in thier target tenant for which they would like to see the history for.
 
 The Team at **CPL** is unable to query update history information for more than 10 subscriptions at a time because after that many, the option is greyed out to select more subscriptoins from the Update Management Center interface. 
 
