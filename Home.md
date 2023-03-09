@@ -29,7 +29,7 @@ The scrum master at Adatum, Emma Kraus assigns the project to the Infrastructure
 
 **Target State**
 
-![Target State Diagram](https://github.com/autocloudarc/0072-Get-AzVMUpdatesByMachineRbk/blob/main/media/Get-AzVMUpdatesRbk.jpg)
+![Target State Diagram](https://github.com/autocloudarc/0072-Get-AzVMUpdatesByMachineRbk/blob/main/media/Get-AzVMUpdatesRbk.png)
 
 **Process**
 
