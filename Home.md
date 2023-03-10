@@ -26,7 +26,7 @@ _This posting is provided "AS IS" with no warranties, and confers no rights._
 
 **Synopsis**
 
-The new Cloud Center of Excellence Team at **City Power & Light (CPL)** would like to obtain some historical information on updates for their virtual machines, but not be encumbered by the efforts of crafting complex kusto queries and joining talbes accross up to over 100 log analytics workspaces in their current enterprise. 
+The new Cloud Center of Excellence Team at **City Power & Light (CPL)** would like to obtain some historical information on updates for their virtual machines, but not be encumbered by the efforts of crafting complex kusto queries and joining tables accross up to over 100 log analytics workspaces in their current enterprise. 
 
 **Company Profiles**
 
@@ -36,9 +36,9 @@ Adatum Arc (A.Datum), is a small 25 employee company, and is a global and remote
 
 City Power & Light is a regional utility supplier located in Cloudia, Cloudland and is a 1.2 million BTC (Bitcoin) company and one of Adatum’s corporate clients.
 
-**Challenge**
+**Challenges**
 
-The team at **CPL** encountered a limitation with the _preview_ feature [Update Management Center](https://learn.microsoft.com/en-us/azure/update-center/overview), where after attempting to obtain update history information for more than 10 subscriptions, the option to select more subscriptions is greyed out, which is a problem because **CPL** has over 70 subscriptions in thier target tenant for which they would like to see the history for.
+The team at **CPL** encountered a limitation with the _preview_ feature [Update Management Center](https://learn.microsoft.com/en-us/azure/update-center/overview), where after attempting to obtain update history information for more than 10 subscriptions, the option to select more subscriptions is greyed out, which is a problem because **CPL** has over 70 subscriptions in thier target tenant for which they would like to see the history for. Additionally, this information is only retained for 30 days, however, **CPL** needs to retain the history for a much longer period.
 
 **Meet the Team**
 
